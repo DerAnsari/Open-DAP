@@ -1,0 +1,16 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.vs/
+.vscode/
+
+# Build artifacts
+.python-version
+*.map
+*.bin
+*.elf
+*.hex
+
+# General
+.DS_Store
